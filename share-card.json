@@ -1,0 +1,22 @@
+{
+  "day": "Day097",
+  "title": "来客後リセット時計",
+  "purpose_line_ja": "来客やイベント後の片づけと休憩を、今の体力に合わせた30分の戻し時計にするツールです。",
+  "use_case_line_ja": "来客が帰った直後、片づけたいけれど少し休みたい時に使います。",
+  "input_panel_title": "場所・体力・休憩を足す",
+  "input_label": "mess_zone_energy_rest_rows",
+  "start_sample": "テーブル / 8 | 玄関 / 6 | 洗面 / 5",
+  "how_it_works_line_ja": "30分の戻し時計と最初の一手を見る。",
+  "main_cta": "来客後30分で試す",
+  "output_label": "30分の戻し時計です",
+  "output_preview_sample": "丸い30分時計に片づけ区間と休憩区間が入り、最初の一手だけ明るく出る画面",
+  "output_preview_result": "30分リセット時計と休憩つき一手カード",
+  "result_object_label": "今日戻す範囲",
+  "preview_tokens": [
+    "体力連動リセット時計",
+    "感情整理",
+    "30分リセット時計と休憩つき一手カード"
+  ],
+  "ui_variant": "reset",
+  "palette_motif": "来客後リセットピーチ"
+}

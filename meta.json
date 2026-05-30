@@ -1,0 +1,193 @@
+{
+  "day": "Day097",
+  "title": "After-Guest Reset Clock",
+  "description": "来客やイベント後の片づけと休憩を、今の体力に合わせた30分の戻し時計にするツール",
+  "genre": "productivity",
+  "theme": "Custom",
+  "story_summary": "来客が帰った直後、片づけたいけれど少し休みたい時 / 全部片づけなくても、今日戻す範囲と休む順番を決められる。",
+  "tool_name": "After-Guest Reset Clock",
+  "core_action": "energy_reset_clock",
+  "twist": "散らかった部屋が、休憩を含んだ小さな時計に収まる。",
+  "one_sentence": "来客やイベント後の片づけと休憩を、今の体力に合わせた30分の戻し時計にするツール",
+  "display_name_ja": "来客後リセット時計",
+  "purpose_line_ja": "来客やイベント後の片づけと休憩を、今の体力に合わせた30分の戻し時計にするツールです。",
+  "use_case_line_ja": "来客が帰った直後、片づけたいけれど少し休みたい時に使います。",
+  "how_it_works_line_ja": "30分の戻し時計と最初の一手を見る。",
+  "simple_steps_ja": [
+    "項目を入れる",
+    "追加や編集をする",
+    "結果を見る"
+  ],
+  "one_line_concept": "来客やイベント後の片づけと休憩を、今の体力に合わせた30分の戻し時計にするツール",
+  "value_category": "感情整理",
+  "target_moment": "来客が帰った直後、片づけたいけれど少し休みたい時",
+  "user_pain": "片づける物が目に入り続け、休んでも落ち着かず、全部やるか全部放置になりやすい。",
+  "current_workaround": "勢いで全部片づける、スマホを見て休む、翌日に回す、家族に声をかける。",
+  "why_this_wins": "散らかった場所、残り体力、明日困る物、休憩したい分数を入れると、30分の戻し時計と休憩位置が出る。",
+  "primary_payoff": "全部片づけなくても、今日戻す範囲と休む順番を決められる。",
+  "repeat_reason": "来客人数、散らかり方、疲れ方が毎回違うから。",
+  "first_20_seconds_flow": [
+    "片づけたい場所と明日困る物を追加する",
+    "今の体力と休憩したい分数を調整する",
+    "30分の戻し時計と最初の一手を見る"
+  ],
+  "input_model": "mess_zone_energy_rest_rows",
+  "tool_shape": "体力連動リセット時計",
+  "practical_use_requirements": {
+    "free_input": true,
+    "sample_as_starting_point": true,
+    "user_can_add_items": true,
+    "user_can_edit_items": true,
+    "user_can_delete_items": true,
+    "result_changes_with_input": true,
+    "fixed_default_choices_only_forbidden": true
+  },
+  "output_artifact": "30分リセット時計と休憩つき一手カード",
+  "empty_state_value": "テーブル、玄関、洗面のサンプルを編集すると、戻し時計の配分が変わる。",
+  "delight_hook": "散らかった部屋が、休憩を含んだ小さな時計に収まる。",
+  "share_hook": "同居人に渡せる分担カードになる。",
+  "interaction_hook": "最初の20秒で入力に応じた結果が変わる",
+  "capture_hook": "丸い30分時計に片づけ区間と休憩区間が入り、最初の一手だけ明るく出る画面",
+  "media_ready_score": 4,
+  "build_to_value_ratio": 5,
+  "problem_family": "post_guest_reset",
+  "input_mode": "editable_zone_energy_rows",
+  "interaction_pattern": "clock_segment_adjust",
+  "output_mode": "reset_clock_cards",
+  "output_label": "30分の戻し時計です",
+  "visual_shape": "rest_cleanup_clock",
+  "emotional_payoff": "疲れていても戻せる範囲が見える",
+  "social_angle": "private",
+  "visual_hook": "丸い30分時計に片づけ区間と休憩区間が入り、最初の一手だけ明るく出る画面",
+  "source_batch_id": "batch-093-099",
+  "family": "post_guest_reset",
+  "mechanic": "clock_segment_adjust",
+  "input_style": "editable_zone_energy_rows",
+  "output_style": "reset_clock_cards",
+  "audience_promise": "全部片づけなくても、今日戻す範囲と休む順番を決められる。",
+  "publish_hook": "散らかった場所、残り体力、明日困る物、休憩したい分数を入れると、30分の戻し時計と休憩位置が出る。",
+  "engine": "brief_locked_rows",
+  "interaction_archetype": "clock_segment_adjust",
+  "page_archetype": "mess_zone_editor_with_reset_clock",
+  "ui_variant": "reset",
+  "intro_variant": "after_guest_clock",
+  "interaction_model": "editable_zone_rows_to_energy_clock",
+  "primary_layout": "mess_zone_editor_with_reset_clock",
+  "result_presentation_style": "reset_clock_and_rest_action_card",
+  "palette_motif": "来客後リセットピーチ",
+  "main_cta": "来客後30分で試す",
+  "input_panel_title": "場所・体力・休憩を足す",
+  "sample_panel_title": "来客後の部屋で試す",
+  "guide_panel_title": "戻し時計の見どころ",
+  "hero_panel_label": "今日戻す範囲",
+  "output_shape": "rest_cleanup_clock",
+  "state_model": "clock_segment_adjust_state",
+  "core_loop": "editable_zone_energy_rows -> clock_segment_adjust -> reset_clock_cards",
+  "component_pack": "rest_cleanup_clock+reset_clock_cards",
+  "scaffold_id": "locked_brief_workbench",
+  "single_shot_text_generator": false,
+  "original_twist": "散らかった部屋が、休憩を含んだ小さな時計に収まる。",
+  "original_one_sentence": "来客やイベント後の片づけと休憩を、今の体力に合わせた30分の戻し時計にするツール",
+  "enhancement_source": "",
+  "enhancement_candidate_id": "",
+  "enhancement_adopted": false,
+  "kill_condition": [
+    "使う瞬間が一文で言えない",
+    "結果物が入力に応じて変わらない",
+    "既存ツールの見た目差分だけになる"
+  ],
+  "plan_scores": {
+    "moment_clarity": 5,
+    "value_speed": 4,
+    "workaround_advantage": 4,
+    "output_strength": 5,
+    "repeatability": 4,
+    "delight_shareability": 3,
+    "build_efficiency": 5
+  },
+  "portfolio_decision": "Pass",
+  "biggest_weakness": "片づけ優先順位づけに見えるリスク",
+  "revision_note": "順序の正しさではなく、体力に合わせて今日戻す量を減らす体験にする。",
+  "revise_priorities": [],
+  "adopted_next_batch_complexity": false,
+  "adopted_next_batch_components": false,
+  "adopted_next_batch_enhancement": false,
+  "next_batch_plan_source": "",
+  "next_batch_slot": null,
+  "next_batch_recommended_components": [],
+  "next_batch_recommended_enhancement": false,
+  "keywords": [
+    "感情整理",
+    "体力連動リセット時計",
+    "post_guest_reset"
+  ],
+  "repo_name": "ai-dev-day-097",
+  "pages_url": "https://ryo909.github.io/ai-dev-day-097/",
+  "youtube_enabled": false,
+  "build_config": {
+    "ui_variant": "reset",
+    "intro_variant": "after_guest_clock",
+    "interaction_model": "editable_zone_rows_to_energy_clock",
+    "primary_layout": "mess_zone_editor_with_reset_clock",
+    "result_presentation_style": "reset_clock_and_rest_action_card",
+    "palette_motif": "来客後リセットピーチ",
+    "main_cta": "来客後30分で試す",
+    "input_panel_title": "場所・体力・休憩を足す",
+    "sample_panel_title": "来客後の部屋で試す",
+    "guide_panel_title": "戻し時計の見どころ",
+    "hero_panel_label": "今日戻す範囲",
+    "output_label": "30分の戻し時計です",
+    "theme": {
+      "a": "#e76f51",
+      "b": "#f4a261",
+      "bg": "#fff7f1",
+      "panel": "#ffffff",
+      "ink": "#2d1d16"
+    },
+    "fields": [
+      {
+        "key": "zone",
+        "label": "場所",
+        "placeholder": "テーブル"
+      },
+      {
+        "key": "minutes",
+        "label": "片づけ分",
+        "placeholder": "8"
+      },
+      {
+        "key": "energy",
+        "label": "体力",
+        "placeholder": "低 / 中 / 高"
+      },
+      {
+        "key": "tomorrow",
+        "label": "明日困る物",
+        "placeholder": "食器"
+      }
+    ],
+    "sample": [
+      {
+        "zone": "テーブル",
+        "minutes": "8",
+        "energy": "低",
+        "tomorrow": "食器"
+      },
+      {
+        "zone": "玄関",
+        "minutes": "6",
+        "energy": "中",
+        "tomorrow": "靴"
+      },
+      {
+        "zone": "洗面",
+        "minutes": "5",
+        "energy": "低",
+        "tomorrow": "タオル"
+      }
+    ],
+    "options": {
+      "restMinutes": 8
+    }
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="来客やイベント後の片づけと休憩を、今の体力に合わせた30分の戻し時計にするツールです。">
+  <title>Day097 — 来客後リセット時計</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <div id="app" data-ui-variant="reset" data-primary-layout="mess_zone_editor_with_reset_clock">
+    <section class="first-view first-view--reset" data-ready-role="first-view">
+      <div class="first-view__top">
+        <div>
+          <p class="mini-label">Day097</p>
+          <p class="first-view__eyebrow">来客後リセットピーチ</p>
+        </div>
+        <a class="intro-link" href="https://github.com/ryo909/ai-dev-day-097" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="first-view__grid">
+        <article class="fv-block" data-ready-role="identity-block">
+          <p class="fv-kicker">何のツールか</p>
+          <h1 data-ready-role="title">来客後リセット時計</h1>
+          <p class="fv-purpose">来客やイベント後の片づけと休憩を、今の体力に合わせた30分の戻し時計にするツールです。</p>
+          <div class="fv-context"><span>こんな時に使う</span><strong>来客が帰った直後、片づけたいけれど少し休みたい時に使います。</strong></div>
+          <ol class="fv-steps"><li>項目を入れる</li><li>追加や編集をする</li><li>結果を見る</li></ol>
+        </article>
+        <article class="fv-block" data-ready-role="start-block">
+          <p class="fv-kicker">最初にやること</p>
+          <h2>場所・体力・休憩を足す</h2>
+          <p class="fv-helper">サンプルは編集用です。自分の項目を追加・編集・削除できます。</p>
+          <button id="sampleFillBtn" class="primary-intro-btn" data-ready-role="primary-cta">来客後30分で試す</button>
+          <p class="fv-inline-note">30分の戻し時計と最初の一手を見る。</p>
+        </article>
+        <article class="fv-block" data-ready-role="output-preview">
+          <p class="fv-kicker">押すと返るもの</p>
+          <h2>30分の戻し時計です</h2>
+          <p class="fv-preview-copy">丸い30分時計に片づけ区間と休憩区間が入り、最初の一手だけ明るく出る画面</p>
+          <div class="fv-preview-tokens"><span class="preview-token">30分リセット時計と休憩つき一手カード</span><span class="preview-token">体力連動リセット時計</span><span class="preview-token">来客人数、散らかり方、疲れ方が毎回違うから。</span></div>
+          <div class="fv-preview-card"><span>今日戻す範囲</span><strong>30分リセット時計と休憩つき一手カード</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <main class="tool-shell tool-shell--reset">
+      <section class="work-card input-card">
+        <div class="section-head">
+          <span>場所・体力・休憩を足す</span>
+          <button id="addRowBtn" class="secondary-btn">項目を追加</button>
+        </div>
+        <p class="hint">入力欄は自由に書き換えられます。削除しても結果がすぐ変わります。</p>
+        <div id="rowEditor" class="row-editor"></div>
+      </section>
+      <section class="work-card result-card-main">
+        <div class="section-head">
+          <span>今日戻す範囲</span>
+          <strong id="heroStat">準備中</strong>
+        </div>
+        <p id="resultLead" class="hint">テーブル、玄関、洗面のサンプルを編集すると、戻し時計の配分が変わる。</p>
+        <div id="statusStrip" class="status-strip"></div>
+        <div id="briefResultZone" class="result-zone"></div>
+      </section>
+      <section class="work-card guide-card">
+        <div class="section-head"><span>戻し時計の見どころ</span></div>
+        <p>散らかった場所、残り体力、明日困る物、休憩したい分数を入れると、30分の戻し時計と休憩位置が出る。</p>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

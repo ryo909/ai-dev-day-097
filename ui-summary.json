@@ -1,0 +1,11 @@
+{
+  "title": "来客後リセット時計",
+  "archetype": "clock_segment_adjust",
+  "interaction_model": "editable_zone_rows_to_energy_clock",
+  "primary_layout": "mess_zone_editor_with_reset_clock",
+  "result_presentation_style": "reset_clock_and_rest_action_card",
+  "palette_motif": "来客後リセットピーチ",
+  "main_cta": "来客後30分で試す",
+  "intro_variant": "after_guest_clock",
+  "ui_variant": "reset"
+}
